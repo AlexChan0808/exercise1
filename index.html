@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Space Shooter Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header><h1>SPACE SHOOTER</h1><span class="edition">ENHANCED EDITION</span></header>
+    <section class="hud" aria-label="Game status">
+      <div>SCORE <strong id="score">0</strong></div>
+      <div>HEALTH <strong id="health" aria-label="3 of 3 health">♥ ♥ ♥</strong></div>
+      <div>LEVEL <strong id="level">1</strong></div>
+    </section>
+    <div class="arena">
+      <canvas id="game" width="480" height="640" aria-label="Space shooter game field"></canvas>
+      <div class="overlay" id="overlay"><div class="panel"><h2 id="overlayTitle">READY, PILOT?</h2><p id="overlayText">Dodge enemy ships and shoot to survive.</p><button id="overlayButton" type="button">START GAME</button></div></div>
+    </div>
+    <nav class="controls" aria-label="Game controls">
+      <button id="start" type="button">Start</button>
+      <button id="pause" type="button" disabled>Pause</button>
+      <button id="restart" type="button">Restart</button>
+      <button id="mute" type="button" aria-pressed="false">🔊 Sound On</button>
+    </nav>
+    <div class="touch-controls" aria-label="Touch controls"><button id="left" type="button" aria-label="Move left">◀</button><button id="fire" type="button">FIRE</button><button id="right" type="button" aria-label="Move right">▶</button></div>
+    <p class="help">Move: ← → or A / D &nbsp; • &nbsp; Shoot: Space &nbsp; • &nbsp; Pause: P<br>Touch: hold ◀, ▶ or FIRE. Refreshing resets progress.</p>
+  </main>
+</body>
+</html>
